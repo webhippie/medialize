@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.11.0](https://github.com/webhippie/medialize/compare/v2.10.0...v2.11.0) (2026-12-07)
+
+* automated release update [skip ci] ([2cd46f2](https://github.com/webhippie/medialize/commit/2cd46f21eef0e279be69b8e49053b4e6b17fbdb8))
+* automated release update [skip ci] ([7518bd1](https://github.com/webhippie/medialize/commit/7518bd10b44100f780b83d99732d3fff9f289233))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([#302](https://github.com/webhippie/medialize/issues/302)) ([4959acc](https://github.com/webhippie/medialize/commit/4959acc70c0d85ab70012cf2ba2fcc4392480538))
+* **mise:** update dependency cosign to v3.1.5 ([#294](https://github.com/webhippie/medialize/issues/294)) ([2c094af](https://github.com/webhippie/medialize/commit/2c094af81eb1fbd1bc824c53783e3929eaba5801))
+* **mise:** update dependency cosign to v3.1.6 ([#295](https://github.com/webhippie/medialize/issues/295)) ([718cd44](https://github.com/webhippie/medialize/commit/718cd44aa27c4782c4f2a6b2a72d7595dd46b8b9))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#297](https://github.com/webhippie/medialize/issues/297)) ([a335aba](https://github.com/webhippie/medialize/commit/a335aba655ded252fc313f820b1031a8e614df52))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([#303](https://github.com/webhippie/medialize/issues/303)) ([ac6171c](https://github.com/webhippie/medialize/commit/ac6171cd36a51f5a74adee369b188f07135ee389))
+* **mise:** update dependency goreleaser to v2.20.4 ([#301](https://github.com/webhippie/medialize/issues/301)) ([cbcb49e](https://github.com/webhippie/medialize/commit/cbcb49e68d35a10e9295c4b87a260f6d49a2412f))
+* **mise:** update dependency goreleaser to v2.20.5 ([#305](https://github.com/webhippie/medialize/issues/305)) ([8493009](https://github.com/webhippie/medialize/commit/849300977ac17d6c8c9b9fc673f2a764a36847c4))
+* **mise:** update dependency hugo to v0.171.0 ([#298](https://github.com/webhippie/medialize/issues/298)) ([3297756](https://github.com/webhippie/medialize/commit/32977565f1d2d01a5851fe82475ee52341d44897))
+* **mise:** update dependency hugo to v0.171.1 ([#304](https://github.com/webhippie/medialize/issues/304)) ([f3fe51c](https://github.com/webhippie/medialize/commit/f3fe51c8851bb7c30a40a17535fb138203bb48d0))
+* **mise:** update dependency prek to v0.5.12 ([#296](https://github.com/webhippie/medialize/issues/296)) ([3300594](https://github.com/webhippie/medialize/commit/330059485151bd4c572fea3ade047d2b18901ebf))
+* **mise:** update dependency prek to v0.6.0 ([#299](https://github.com/webhippie/medialize/issues/299)) ([76263ba](https://github.com/webhippie/medialize/commit/76263baab962858d93aaa70b3ea6b05ab7653e2c))
+* **mise:** update dependency task to v3.55.0 ([#300](https://github.com/webhippie/medialize/issues/300)) ([2c40c4c](https://github.com/webhippie/medialize/commit/2c40c4cbcede94b66b5e4a5dd0eaec958903ccee))
+
 ## [2.10.0](https://github.com/webhippie/medialize/compare/v2.9.7...v2.10.0) (2026-11-23)
 
 * automated release update [skip ci] ([9288d6a](https://github.com/webhippie/medialize/commit/9288d6ac7bc78c33ccb979d0f2a9b3f33a0fe28b))
