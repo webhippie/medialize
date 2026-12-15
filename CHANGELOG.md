@@ -1,5 +1,28 @@
 # Changelog
 
+## [2.11.1](https://github.com/webhippie/medialize/compare/v2.11.0...v2.11.1) (2026-12-15)
+
+* automated release update [skip ci] ([f92bf03](https://github.com/webhippie/medialize/commit/f92bf03886244eb33289e29d9783fba35d3a61f7))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#315](https://github.com/webhippie/medialize/issues/315)) ([b1e28a0](https://github.com/webhippie/medialize/commit/b1e28a0bc10b87a6c114aa7e7e8f8b7ff0956580))
+
+### Dependencies
+
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.3 ([#313](https://github.com/webhippie/medialize/issues/313)) ([7854964](https://github.com/webhippie/medialize/commit/78549647c830c8db0b26fcf2e5f174430bbb0962))
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#311](https://github.com/webhippie/medialize/issues/311)) ([c66d1e4](https://github.com/webhippie/medialize/commit/c66d1e401cb26e374f5327bf69699f9417880ccf))
+* **mise:** update dependency go to v1.27.5 ([#308](https://github.com/webhippie/medialize/issues/308)) ([1ba305f](https://github.com/webhippie/medialize/commit/1ba305f33540efed535026da713737616d1d17f5))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#312](https://github.com/webhippie/medialize/issues/312)) ([b3f3da3](https://github.com/webhippie/medialize/commit/b3f3da310f2657c9cb5a3f06ac9cf5bb93e4242c))
+* **mise:** update dependency goreleaser to v2.20.6 ([#314](https://github.com/webhippie/medialize/issues/314)) ([4809602](https://github.com/webhippie/medialize/commit/480960226dde8e4366c066a271824e835927edb7))
+* **mise:** update dependency hugo to v0.171.2 ([af4127d](https://github.com/webhippie/medialize/commit/af4127dc452cdedbccae6bde4a8e09cd59a99b26))
+* **mise:** update dependency hugo to v0.172.0 ([#310](https://github.com/webhippie/medialize/issues/310)) ([0c85f75](https://github.com/webhippie/medialize/commit/0c85f75dc6b06419c972ff90216e283334db6b58))
+* **mise:** update dependency hugo to v0.172.1 ([#316](https://github.com/webhippie/medialize/issues/316)) ([7fb9d2d](https://github.com/webhippie/medialize/commit/7fb9d2d7197c4cdf94a9e9226611c2b94b25b11a))
+* **mise:** update dependency hugo to v0.172.2 ([#317](https://github.com/webhippie/medialize/issues/317)) ([93bdfe8](https://github.com/webhippie/medialize/commit/93bdfe89bd56854f1c378ebd7d2e4c80b46434e3))
+* **mise:** update dependency hugo to v0.172.3 ([#318](https://github.com/webhippie/medialize/issues/318)) ([fc1364c](https://github.com/webhippie/medialize/commit/fc1364c0ac0e8d6481bdccedb48e939ce7a63710))
+* **mise:** update dependency prek to v0.6.1 ([3cddeca](https://github.com/webhippie/medialize/commit/3cddecaff6d2ad4ef4e6c8cb1251325c7e3adc5f))
+* **patch:** update golang docker tag to v1.27.5 ([#309](https://github.com/webhippie/medialize/issues/309)) ([68858e2](https://github.com/webhippie/medialize/commit/68858e2f90446ce54fb33576558cdb95b723dd28))
+
 ## [2.11.0](https://github.com/webhippie/medialize/compare/v2.10.0...v2.11.0) (2026-12-07)
 
 * automated release update [skip ci] ([2cd46f2](https://github.com/webhippie/medialize/commit/2cd46f21eef0e279be69b8e49053b4e6b17fbdb8))
