@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.11.2](https://github.com/webhippie/medialize/compare/v2.11.1...v2.11.2) (2026-12-21)
+
+* automated release update [skip ci] ([ea06812](https://github.com/webhippie/medialize/commit/ea068121c50fa878d46438474385f491103d20f8))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 5cae533 ([#320](https://github.com/webhippie/medialize/issues/320)) ([422b5cd](https://github.com/webhippie/medialize/commit/422b5cdb30548eb25b2b6b7d940a7dd95b8892c4))
+* **deps:** update docker digests ([#321](https://github.com/webhippie/medialize/issues/321)) ([54bdca9](https://github.com/webhippie/medialize/commit/54bdca959ba123880ee7afce2d9f42d04243ac2e))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#323](https://github.com/webhippie/medialize/issues/323)) ([21bd27b](https://github.com/webhippie/medialize/commit/21bd27bc020408145a9fa83c07b551394bc85d5e))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.7 ([#324](https://github.com/webhippie/medialize/issues/324)) ([dcd667f](https://github.com/webhippie/medialize/commit/dcd667f36568d31a39ed91c16f695f3fe7e3e801))
+* **mise:** update dependency github:sass/dart-sass to v2 ([#322](https://github.com/webhippie/medialize/issues/322)) ([0e7a9dc](https://github.com/webhippie/medialize/commit/0e7a9dcdf0641bd3990e87259db467927bd029ae))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#326](https://github.com/webhippie/medialize/issues/326)) ([93ba5b7](https://github.com/webhippie/medialize/commit/93ba5b7ce954c87ea9e7a1bcd536b49226117455))
+* **mise:** update dependency hugo to v0.172.4 ([#325](https://github.com/webhippie/medialize/issues/325)) ([f344aa1](https://github.com/webhippie/medialize/commit/f344aa15ced889474b62dcaab65967be5655bba9))
+* **mise:** update dependency prek to v0.6.2 ([#327](https://github.com/webhippie/medialize/issues/327)) ([ae60efb](https://github.com/webhippie/medialize/commit/ae60efbc9a91ba04384fef6030524fe6fe366fb7))
+
 ## [2.11.1](https://github.com/webhippie/medialize/compare/v2.11.0...v2.11.1) (2026-12-15)
 
 * automated release update [skip ci] ([f92bf03](https://github.com/webhippie/medialize/commit/f92bf03886244eb33289e29d9783fba35d3a61f7))
